@@ -1,0 +1,74 @@
+# .project metadata for Logging Operator (Kube Logging)
+# Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
+
+# TODO: Add maturity_log entry with TOC issue URL
+# TODO: Set project_lead GitHub handle
+# TODO: Set slack_channels
+# TODO: Set identity_type under legal (has_dco, has_cla)
+# TODO: Add package_managers if distributed via registries
+# TODO: No maintainers found in cncf/foundation project-maintainers.csv — add maintainer handles manually
+
+schema_version: "1.0.0"
+slug: "logging-operator-kube-logging"
+name: "Logging Operator (Kube Logging)"
+description: "Logging operator for Kubernetes"
+type: "project"
+# TODO: Set project lead GitHub handle
+# project_lead: "github-handle"
+# TODO: Set CNCF Slack channel(s)
+# slack_channels:
+#   - name: "#logging-operator-kube-logging"
+#     primary: true
+
+maturity_log:
+  - phase: "sandbox"
+    date: "2023-09-19T00:00:00Z"
+    issue: "https://github.com/cncf/toc/issues/XXX" # TODO: Set TOC issue URL
+
+repositories:
+  - "https://github.com/kube-logging/logging-operator"
+
+website: "https://kube-logging.dev/"
+
+artwork: "https://landscape.cncf.io/logos/logging-operator.svg"
+
+adopters:
+  path: "https://github.com/kube-logging/logging-operator/blob/master/ADOPTERS.md"
+
+
+# TODO: Add package manager identifiers if your project is distributed via registries
+# package_managers:
+#   docker: "kube-logging/logging-operator"
+
+social:
+  twitter: "https://twitter.com/kubelogging"
+
+security:
+  policy:
+    path: "https://github.com/kube-logging/.github/blob/main/SECURITY.md"
+  contact:
+    advisory_url: "https://github.com/kube-logging/logging-operator/security/advisories/new"
+
+governance:
+  contributing:
+    path: "https://github.com/kube-logging/logging-operator/blob/master/CONTRIBUTING.md"
+  code_of_conduct:
+    path: "https://github.com/kube-logging/.github/blob/main/CODE_OF_CONDUCT.md"
+
+legal:
+  license:
+    path: "https://github.com/kube-logging/logging-operator/blob/master/LICENSE"
+  identity_type:
+    has_dco: true
+    has_cla: false
+    dco_url:
+      path: "https://developercertificate.org/"
+
+documentation:
+  readme:
+    path: "https://github.com/kube-logging/logging-operator/blob/master/README.md"
+
+landscape:
+  category: "Observability and Analysis"
+  subcategory: "Observability"
+
