@@ -1,32 +1,24 @@
 # .project metadata for Logging Operator (Kube Logging)
 # Documentation: https://github.com/cncf/automation/tree/main/utilities/dot-project
 
-# TODO: Add maturity_log entry with TOC issue URL
-# TODO: Set project_lead GitHub handle
-# TODO: Set slack_channels
-# TODO: Set identity_type under legal (has_dco, has_cla)
-# TODO: Add package_managers if distributed via registries
-# TODO: No maintainers found in cncf/foundation project-maintainers.csv — add maintainer handles manually
-
 schema_version: "1.0.0"
 slug: "logging-operator-kube-logging"
 name: "Logging Operator (Kube Logging)"
 description: "Logging operator for Kubernetes"
 type: "project"
-# TODO: Set project lead GitHub handle
-# project_lead: "github-handle"
-# TODO: Set CNCF Slack channel(s)
-# slack_channels:
-#   - name: "#logging-operator-kube-logging"
-#     primary: true
+project_lead: "csatib02"
+slack_channels:
+  - name: "#logging-operator"
+    primary: true
 
 maturity_log:
   - phase: "sandbox"
     date: "2023-09-19T00:00:00Z"
-    issue: "https://github.com/cncf/toc/issues/XXX" # TODO: Set TOC issue URL
+    issue: "https://github.com/cncf/sandbox/issues/151"
 
 repositories:
   - "https://github.com/kube-logging/logging-operator"
+  - "https://github.com/kube-logging/telemetry-controller"
 
 website: "https://kube-logging.dev/"
 
@@ -35,10 +27,13 @@ artwork: "https://landscape.cncf.io/logos/logging-operator.svg"
 adopters:
   path: "https://github.com/kube-logging/logging-operator/blob/master/ADOPTERS.md"
 
-
-# TODO: Add package manager identifiers if your project is distributed via registries
-# package_managers:
-#   docker: "kube-logging/logging-operator"
+package_managers:
+  docker:
+    - "ghcr.io/kube-logging/logging-operator"
+    - "ghcr.io/kube-logging/telemetry-controller"
+  helm:
+    - "oci://ghcr.io/kube-logging/helm-charts/logging-operator"
+    - "oci://ghcr.io/kube-logging/helm-charts/telemetry-controller"
 
 social:
   twitter: "https://twitter.com/kubelogging"
